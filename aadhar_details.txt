@@ -1,0 +1,75 @@
+EXTRACTED DETAILS
+-------------------------
+Name           : Aryan Manoj Puthwam
+Year of Birth  : 2006
+Gender         : Male
+Aadhaar Number : 4386 3469 0297
+
+-------------------------
+RAW OCR TEXT (for debugging)
+-------------------------
+" ८» Ref. No : 000179 73-00055075-0005 7566
+
+“ACA AL
+
+| UB 03139278 3 IN
+
+y आपला आधार क्रमांक / Your Aadhaar No. :
+
+t
+
+4386 3469 0297 ©
+
+4
+
+| आधार - सामान्य माणसाचा अधिकार
+
+p SEA SET APT अधिकार
+
+< आ .. v4
+
+आर्यन मनोज TIA लिन - ime
+Aryan Manoj Puthwam
+
+ry दि Ret No 00017974 90055075 QUU /56¢
+A
+| UB 03139278 3 IN
+2 WITT TS क्रमांक / Your Aadhaar No. -
+| 4386 3469 0297
+... आधार - सामान्य माणसाचा अधिकार
+TEST STDIN
+2 मनोज पुत्रन .
+Aryan Manoj Puthay _.. , a
+‘2 जन्म वर्ष / Year
+परुष / Male
+=> 2
+STH —
+
+n धन Ref. No : 00017973 00055075-0005 756¢
+"1 ॥॥॥|||||||||||||]|॥
+' UB 03139278 3 IN
+> औआपला आधार क्रमांक / Your Aadhaar No. :
+|
+| 4386 3469 0297
+... आधार - सामान्य माणसाचा अधिकार
+$$$ EEN SIX
+2 मनोज पुत्रन कि ी
+Aryan Manoj Puthran -
+i, जन्म वर्ष / Year
+परुष / Male
+- 2
+आधार —
+
+a =
+S
+n Ref. No : 000179 73-00055075-00057566
+| UB 03139278 3 IN
+gy जाजला आधार क्रमांक / Yoyr Aadhaar No. :
+t
+4386 3469 0297
+, आधार - सामान्य
+\ SATE ee maaan a ein em me mm @ « FO ONO Ot ae wwe ae wie a
+Aryan Manoj P thran one eee
+हा... जन्म वर्ष / Year of ith 2006 ही
+“a RG के nets mae .-
+ः a ऊ ना arta
